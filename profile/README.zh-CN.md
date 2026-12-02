@@ -25,7 +25,7 @@ Zeroth 正引领消费级机器人发展的新浪潮。
 
 ## 在线仿真器
 
-在浏览器中操控 RoboRigo、切换场景，并实时查看策略与遥测数据。
+在浏览器中操控不同机器人、切换场景，并实时查看策略与遥测数据。
 
 [![在线体验](https://img.shields.io/badge/在线体验-FFD21E?style=for-the-badge&logo=huggingface&logoColor=181717)](https://huggingface.co/spaces/ZerothRobot/ZerothRobot-simulator)
 

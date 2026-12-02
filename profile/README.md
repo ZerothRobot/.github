@@ -25,7 +25,7 @@ At Zeroth, we are leading the next wave of consumer robotics.
 
 ## Online simulator
 
-Drive RoboRigo, switch scenes, and inspect policies in real time — all in your browser.
+Control different robots, switch scenes, and inspect policies in real time — all in your browser.
 
 [![Launch live demo](https://img.shields.io/badge/Launch_live_demo-FFD21E?style=for-the-badge&logo=huggingface&logoColor=181717)](https://huggingface.co/spaces/ZerothRobot/ZerothRobot-simulator)
 
