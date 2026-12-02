@@ -37,33 +37,27 @@ Zeroth 正引领消费级机器人发展的新浪潮。
 
 ## 探索我们的项目
 
-### M1 EDU
+### [M1 EDU](https://github.com/ZerothRobot/M1_EDU)
 
 你的第一台 RL 人形机器人。
-
-[![探索 M1 EDU](https://img.shields.io/badge/探索_M1_EDU-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/ZerothRobot/M1_EDU)
 
 <div align="center">
   <img src="../assets/projects/m1-tai-chi.gif" alt="M1 EDU 演示太极动作" width="49%" />
   <img src="../assets/projects/m1-dance.gif" alt="M1 EDU 舞蹈动作" width="49%" />
 </div>
 
-### M3（Bridge）
+### [M3（Bridge）](https://github.com/ZerothRobot/openbridge)
 
 天生为 AI 而造，随你而动。
-
-[![探索 OpenBridge](https://img.shields.io/badge/探索_OpenBridge-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/ZerothRobot/openbridge)
 
 <div align="center">
   <img src="../assets/projects/bridge-backflip.gif" alt="Bridge 机器人后空翻动作" width="49%" />
   <img src="../assets/projects/bridge-dance.gif" alt="Bridge 机器人舞蹈动作" width="49%" />
 </div>
 
-### RoboRigo
+### [RoboRigo](https://github.com/ZerothRobot/roborigo)
 
 全开源 DIY 机器人平台。
-
-[![查看 RoboRigo](https://img.shields.io/badge/查看_RoboRigo-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/ZerothRobot/roborigo)
 
 <div align="center">
   <img src="../assets/projects/roborigo-robot-dance.gif" alt="RoboRigo 跳机器人舞" width="49%" />
